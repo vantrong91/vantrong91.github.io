@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AV Tech VN – Ứng dụng</title>
+  <meta name="description" content="Trang nhà phát triển AV Tech VN: AV Calendar – Lịch Âm Dương, AV Kiot – bán hàng và quản lý kho offline.">
+  <style>
+    :root { --ink: #1c1917; --muted: #6b6461; --brand: #ff7a00; --bg: #faf7f4; --card: #ffffff; --line: #ece6e1; }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #f5f1ee; --muted: #b3aba6; --bg: #171412; --card: #221e1b; --line: #332d29; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
+    main { max-width: 960px; margin: 0 auto; padding: 48px 20px 64px; }
+    h1 { font-size: 28px; margin: 0 0 4px; }
+    .sub { color: var(--muted); margin: 0 0 32px; }
+    .apps { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+    .app { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 24px; }
+    .app h2 { margin: 0 0 4px; font-size: 22px; }
+    .app h2 span { color: var(--brand); }
+    .app p { margin: 8px 0 16px; }
+    .links { display: flex; flex-wrap: wrap; gap: 8px; }
+    .links a { display: inline-block; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line); color: var(--ink); text-decoration: none; font-size: 15px; }
+    .links a.primary { background: var(--brand); border-color: var(--brand); color: #fff; }
+    footer { margin-top: 40px; color: var(--muted); font-size: 14px; }
+    footer a { color: inherit; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>AV Tech VN</h1>
+    <p class="sub">Ứng dụng di động cho người Việt.</p>
+
+    <div class="apps">
+    <section class="app">
+      <h2><span>AV</span> Calendar – Lịch Âm Dương</h2>
+      <p>Lịch âm dương Việt Nam, nhắc ngày giỗ và sinh nhật theo âm lịch, đếm ngược Tết, văn khấn và widget màn hình chính. Không cần tài khoản, dữ liệu chỉ lưu trên máy, dùng được không cần mạng.</p>
+      <div class="links">
+        <a class="primary" href="https://apps.apple.com/app/id6833057953">App Store</a>
+        <a class="primary" href="https://play.google.com/store/apps/details?id=vn.avtech.avcalendar">Google Play</a>
+        <a href="avcalendar-legal/privacy/">Chính sách quyền riêng tư</a>
+        <a href="avcalendar-legal/terms/">Điều khoản sử dụng</a>
+      </div>
+    </section>
+
+    <section class="app">
+      <h2><span>AV</span> Kiot – Bán hàng &amp; quản lý kho</h2>
+      <p>Bán hàng và quản lý kho offline.</p>
+      <div class="links">
+        <a href="avkiot-legal/privacy/">Chính sách quyền riêng tư</a>
+        <a href="avkiot-legal/terms/">Điều khoản sử dụng</a>
+      </div>
+    </section>
+    </div>
+
+    <footer>
+      <p>Liên hệ hỗ trợ: <a href="mailto:trongvan1991@gmail.com">trongvan1991@gmail.com</a></p>
+      <p>© 2026 AV Tech VN</p>
+    </footer>
+  </main>
+</body>
+</html>
